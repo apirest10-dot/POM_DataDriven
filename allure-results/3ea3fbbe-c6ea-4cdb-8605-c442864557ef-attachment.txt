@@ -1,0 +1,107 @@
+Status code is: 200
+Status message is: OK
+Project created successfully: {
+  expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+  self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10071',
+  id: '10071',
+  key: 'UPDATEKEY',
+  description: 'Me Created Project',
+  lead: {
+    self: 'https://apiplaywright.atlassian.net/rest/api/3/user?accountId=62be8ebeed036549273ea91f',
+    accountId: '62be8ebeed036549273ea91f',
+    avatarUrls: {
+      '48x48': 'https://secure.gravatar.com/avatar/3ad7021f342cb97605905ae414b4ea04?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FR-2.png',
+      '24x24': 'https://secure.gravatar.com/avatar/3ad7021f342cb97605905ae414b4ea04?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FR-2.png',
+      '16x16': 'https://secure.gravatar.com/avatar/3ad7021f342cb97605905ae414b4ea04?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FR-2.png',
+      '32x32': 'https://secure.gravatar.com/avatar/3ad7021f342cb97605905ae414b4ea04?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FR-2.png'
+    },
+    displayName: 'Ranga',
+    active: true
+  },
+  components: [],
+  issueTypes: [
+    {
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/issuetype/10103',
+      id: '10103',
+      description: 'A collection of related bugs, stories, and tasks.',
+      iconUrl: 'https://apiplaywright.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10307?size=medium',
+      name: 'Epic',
+      subtask: false,
+      avatarId: 10307,
+      hierarchyLevel: 1
+    },
+    {
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/issuetype/10104',
+      id: '10104',
+      description: 'Subtasks track small pieces of work that are part of a larger task.',
+      iconUrl: 'https://apiplaywright.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10316?size=medium',
+      name: 'Subtask',
+      subtask: true,
+      avatarId: 10316,
+      hierarchyLevel: -1
+    },
+    {
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/issuetype/10105',
+      id: '10105',
+      description: 'A small, distinct piece of work.',
+      iconUrl: 'https://apiplaywright.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium',
+      name: 'Task',
+      subtask: false,
+      avatarId: 10318,
+      hierarchyLevel: 0
+    },
+    {
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/issuetype/10106',
+      id: '10106',
+      description: 'Created by Jira Agile - do not edit or delete. Issue type for a user story.',
+      iconUrl: 'https://apiplaywright.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10315?size=medium',
+      name: 'Story',
+      subtask: false,
+      avatarId: 10315,
+      hierarchyLevel: 0
+    },
+    {
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/issuetype/10107',
+      id: '10107',
+      description: '',
+      iconUrl: 'https://apiplaywright.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10314?size=medium',
+      name: 'Feature',
+      subtask: false,
+      avatarId: 10314,
+      hierarchyLevel: 0
+    },
+    {
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/issuetype/10108',
+      id: '10108',
+      description: 'A problem or error.',
+      iconUrl: 'https://apiplaywright.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10303?size=medium',
+      name: 'Bug',
+      subtask: false,
+      avatarId: 10303,
+      hierarchyLevel: 0
+    }
+  ],
+  assigneeType: 'PROJECT_LEAD',
+  versions: [],
+  name: 'Jira_UPdate',
+  roles: {
+    'atlassian-addons-project-access': 'https://apiplaywright.atlassian.net/rest/api/3/project/10071/role/10103',
+    Administrator: 'https://apiplaywright.atlassian.net/rest/api/3/project/10071/role/10099',
+    'jira-guest-member': 'https://apiplaywright.atlassian.net/rest/api/3/project/10071/role/10102',
+    Viewer: 'https://apiplaywright.atlassian.net/rest/api/3/project/10071/role/10101',
+    Member: 'https://apiplaywright.atlassian.net/rest/api/3/project/10071/role/10100'
+  },
+  avatarUrls: {
+    '48x48': 'https://apiplaywright.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10401',
+    '24x24': 'https://apiplaywright.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10401?size=small',
+    '16x16': 'https://apiplaywright.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10401?size=xsmall',
+    '32x32': 'https://apiplaywright.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10401?size=medium'
+  },
+  projectTypeKey: 'software',
+  simplified: true,
+  style: 'next-gen',
+  isPrivate: false,
+  properties: {},
+  entityId: 'c7c3d54d-4713-4ba0-b844-15d119f07a5f',
+  uuid: 'c7c3d54d-4713-4ba0-b844-15d119f07a5f'
+}

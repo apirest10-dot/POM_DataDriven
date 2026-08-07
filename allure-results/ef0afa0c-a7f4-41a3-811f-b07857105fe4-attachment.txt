@@ -1,0 +1,2 @@
+Status code is: 400
+Status message is: Bad Request

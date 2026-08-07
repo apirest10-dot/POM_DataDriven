@@ -1,0 +1,2 @@
+Status code is: 405
+Status message is: Method Not Allowed
