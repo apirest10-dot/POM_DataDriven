@@ -1,0 +1,88 @@
+Status Code is::200
+Status Message is::OK
+Total Projects: 7
+{
+  self: 'https://apiplaywright.atlassian.net/rest/api/3/project/search?maxResults=5&startAt=0',
+  nextPage: 'https://apiplaywright.atlassian.net/rest/api/3/project/search?maxResults=5&startAt=5',
+  maxResults: 5,
+  startAt: 0,
+  total: 7,
+  isLast: false,
+  values: [
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10003',
+      id: '10003',
+      key: 'AUT',
+      name: 'AutomatioProject',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: 'f524b5d0-cdff-4501-9279-3daf9a2e1308',
+      uuid: 'f524b5d0-cdff-4501-9279-3daf9a2e1308'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10069',
+      id: '10069',
+      key: 'AUTKEY',
+      name: 'PlayWrightDEMO',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: 'e098f628-7a51-4f3c-9985-23dca0c53e16',
+      uuid: 'e098f628-7a51-4f3c-9985-23dca0c53e16'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10070',
+      id: '10070',
+      key: 'DEMOKEY234',
+      name: 'DEMOPlay',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: 'a7a17817-c452-4a33-be54-3a2cd2f5dbfd',
+      uuid: 'a7a17817-c452-4a33-be54-3a2cd2f5dbfd'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10002',
+      id: '10002',
+      key: 'MAN',
+      name: 'ManualProject',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: 'c0cd659e-de9a-417b-8e3e-4584b246aad8',
+      uuid: 'c0cd659e-de9a-417b-8e3e-4584b246aad8'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10001',
+      id: '10001',
+      key: 'PLAYW',
+      name: 'PlayWrightProject',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: false,
+      style: 'classic',
+      isPrivate: false,
+      properties: {},
+      entityId: '7d61e376-aec4-4a88-9176-f7ee959f2ce0',
+      uuid: '7d61e376-aec4-4a88-9176-f7ee959f2ce0'
+    }
+  ]
+}

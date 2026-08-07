@@ -1,0 +1,70 @@
+Total Projects: 4
+{
+  self: 'https://apiplaywright.atlassian.net/rest/api/3/project/search?maxResults=5&startAt=0',
+  maxResults: 5,
+  startAt: 0,
+  total: 4,
+  isLast: true,
+  values: [
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10003',
+      id: '10003',
+      key: 'AUT',
+      name: 'AutomatioProject',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: 'f524b5d0-cdff-4501-9279-3daf9a2e1308',
+      uuid: 'f524b5d0-cdff-4501-9279-3daf9a2e1308'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10002',
+      id: '10002',
+      key: 'MAN',
+      name: 'ManualProject',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: 'c0cd659e-de9a-417b-8e3e-4584b246aad8',
+      uuid: 'c0cd659e-de9a-417b-8e3e-4584b246aad8'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10001',
+      id: '10001',
+      key: 'PLAYW',
+      name: 'PlayWrightProject',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: false,
+      style: 'classic',
+      isPrivate: false,
+      properties: {},
+      entityId: '7d61e376-aec4-4a88-9176-f7ee959f2ce0',
+      uuid: '7d61e376-aec4-4a88-9176-f7ee959f2ce0'
+    },
+    {
+      expand: 'description,lead,issueTypes,url,projectKeys,permissions,insight',
+      self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10000',
+      id: '10000',
+      key: 'SCRUM',
+      name: 'APITesting',
+      avatarUrls: [Object],
+      projectTypeKey: 'software',
+      simplified: true,
+      style: 'next-gen',
+      isPrivate: false,
+      properties: {},
+      entityId: '872dd923-d82a-4267-b729-87c7f46cbcf3',
+      uuid: '872dd923-d82a-4267-b729-87c7f46cbcf3'
+    }
+  ]
+}

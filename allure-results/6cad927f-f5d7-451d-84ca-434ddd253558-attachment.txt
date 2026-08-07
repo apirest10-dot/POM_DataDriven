@@ -1,0 +1,6 @@
+Status code is: 201
+Project created successfully: {
+  self: 'https://apiplaywright.atlassian.net/rest/api/3/project/10036',
+  id: 10036,
+  key: 'TESTKEY'
+}

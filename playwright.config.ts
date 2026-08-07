@@ -22,10 +22,7 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : 10,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: [['html',],['monocart-reporter', { 
-        name: "My Test Report", 
-        outputFile: './monocart-report/index.html' 
-    }],['allure-playwright', { 
+  reporter: [['html',],['allure-playwright', { 
         name: "MyAllure-Report", 
         outputFile: './allure-playwright/index.html' 
     }]
